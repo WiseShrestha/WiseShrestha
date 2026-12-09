@@ -1,28 +1,24 @@
 <div align="center">
 
 <a href="https://wiseshrestha.github.io/GuptiOS/">
-  <img src="assets/guptios-welcome.svg" width="100%" alt="GuptiOS desktop: welcome to Shresth Gupta’s personal desktop. Computer Science and Business at KAIST." />
+  <img src="assets/holo-hero.svg" width="100%" alt="GuptiOS Holo Edition: a holographic interface introducing Shresth Gupta, Computer Science and Business at KAIST." />
 </a>
 
-<sub>PERSONAL EDITION &nbsp; · &nbsp; A LITTLE CORNER OF THE INTERNET</sub>
-
-<br><br>
-
-[🖥️ Open GuptiOS](https://wiseshrestha.github.io/GuptiOS/) &nbsp;&nbsp; · &nbsp;&nbsp; [📁 Explore projects](#-projects) &nbsp;&nbsp; · &nbsp;&nbsp; [👤 About me](#-about-me)
+<sub><code>◆ GUPTIOS · HOLO EDITION</code> &nbsp;·&nbsp; <code>QUANT · ML · VENTURES</code> &nbsp;·&nbsp; <code>● ONLINE</code></sub>
 
 </div>
 
 <br>
 
-### 👤 &nbsp; About Me
+<img src="assets/hdr-identity.svg" width="100%" alt="01 — Identity" />
 
-> **Shresth Gupta** &nbsp; / &nbsp; Computer Science + Business at KAIST  
-> Curious about the places where code, numbers, and business meet.
+> **Shresth Gupta** &nbsp;/&nbsp; Computer Science + Business at KAIST  
+> *Curious about the places where code, numbers, and business meet.*
 
-I enjoy exploring quantitative finance and entrepreneurship, and building things along the way—from machine learning experiments to playful web experiences. Away from the keyboard, you might find me playing guitar, gaming, reading, or planning the next trip.
+I enjoy exploring **quantitative finance** and **entrepreneurship**, and building things along the way — from machine learning experiments to playful web experiences. Away from the keyboard, you might find me playing guitar, gaming, reading, or planning the next trip.
 
 <details>
-<summary>📄 &nbsp; Open a little more about me</summary>
+<summary><code>▸ DECRYPT EXTENDED PROFILE</code></summary>
 <br>
 
 I like getting into the details: understanding a dataset, an algorithm, or the thinking behind a business decision. GuptiOS is my personal desktop for collecting the work and interests I pick up along the way.
@@ -31,42 +27,43 @@ I like getting into the details: understanding a dataset, an algorithm, or the t
 
 <br>
 
-### 📁 &nbsp; Projects
+<img src="assets/hdr-projects.svg" width="100%" alt="02 — Project Archive" />
 
-`C:\GuptiOS\Projects` &nbsp; · &nbsp; Selected work, built out of curiosity
+<a href="https://github.com/WiseShrestha/GuptiOS">
+  <img src="assets/card-guptios.svg" width="100%" alt="GuptiOS — my personal portfolio, inspired by a retro desktop." />
+</a>
 
-| &nbsp; | Project | What's inside |
-|:---:|:---|:---|
-| 🧠 | **[MNIST Project](https://github.com/WiseShrestha/MNIST_Project)** | A PyTorch neural network for recognizing handwritten digits. |
-| 💸 | **[CampusSplit](https://github.com/WiseShrestha/campussplit)** | A student-focused prototype for splitting expenses on Solana Devnet. |
-| 📚 | **[Bookinator](https://github.com/WiseShrestha/Bookinator)** | A question-led experience for finding a half-remembered book. |
-| 🖥️ | **[GuptiOS](https://github.com/WiseShrestha/GuptiOS)** | My personal portfolio, inspired by a retro desktop. |
-| 🤝 | **[HelpLoop](https://github.com/WiseShrestha/HelpLoop)** | A study-help exchange concept for KAIST students. |
-
-<br>
-
-### 💾 &nbsp; Toolbox
-
-```text
-C:\GuptiOS> what-am-i-exploring
-
-  BUILDING      JavaScript  ·  TypeScript  ·  HTML  ·  CSS
-  EXPLORING     Python  ·  PyTorch  ·  Solana  ·  Product design
-  INTERESTS     Quantitative finance  ·  Entrepreneurship
-```
+<p>
+  <a href="https://github.com/WiseShrestha/MNIST_Project"><img src="assets/card-mnist.svg" width="49%" alt="MNIST Project — a PyTorch neural network for recognizing handwritten digits." /></a>
+  <a href="https://github.com/WiseShrestha/campussplit"><img src="assets/card-campussplit.svg" width="49%" alt="CampusSplit — a student-focused prototype for splitting expenses on Solana Devnet." /></a>
+</p>
+<p>
+  <a href="https://github.com/WiseShrestha/Bookinator"><img src="assets/card-bookinator.svg" width="49%" alt="Bookinator — a question-led experience for finding a half-remembered book." /></a>
+  <a href="https://github.com/WiseShrestha/HelpLoop"><img src="assets/card-helploop.svg" width="49%" alt="HelpLoop — a study-help exchange concept for KAIST students." /></a>
+</p>
 
 <br>
 
-### ✉️ &nbsp; Find me
+<img src="assets/hdr-systems.svg" width="100%" alt="03 — Systems Manifest" />
 
-Pull up a chair and explore the full desktop: **[Launch GuptiOS ↗](https://wiseshrestha.github.io/GuptiOS/)**
+<img src="assets/systems.svg" width="100%" alt="Building: JavaScript, TypeScript, HTML, CSS. Exploring: Python, PyTorch, Solana, Product design. Interests: Quantitative finance, Entrepreneurship." />
 
-<br>
+<br><br>
 
----
+<img src="assets/hdr-uplink.svg" width="100%" alt="04 — Uplink" />
 
 <div align="center">
 
-<sub>🟢 &nbsp; GUPTIOS &nbsp; · &nbsp; PERSONAL EDITION &nbsp; · &nbsp; MADE FOR THE CURIOUS</sub>
+<sub>Pull up a chair and explore the full desktop.</sub>
+
+<br><br>
+
+<a href="https://wiseshrestha.github.io/GuptiOS/"><img src="assets/btn-launch.svg" width="38%" alt="Launch GuptiOS" /></a>
+&nbsp;
+<a href="https://github.com/WiseShrestha?tab=repositories"><img src="assets/btn-repos.svg" width="38%" alt="All repositories" /></a>
+
+<br><br>
+
+<img src="assets/footer.svg" width="100%" alt="GuptiOS · Holo Edition · Made for the curious" />
 
 </div>

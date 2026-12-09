@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 60" width="380" height="60" role="img" aria-labelledby="t d">
+<title id="t">ALL REPOSITORIES ↗</title>
+<desc id="d">ALL REPOSITORIES ↗</desc>
+<style>
+.m{font-family:'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.s{font-family:'Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.blink{animation:blink 1.1s steps(1) infinite}
+.flick{animation:flick 8s linear infinite}
+.trace{animation:trace 7s linear infinite}
+.eq{transform-box:fill-box;transform-origin:center;animation:eq 1.6s ease-in-out infinite alternate}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes flick{0%,90%,100%{opacity:1}91%{opacity:.55}92%{opacity:1}95%{opacity:.7}96%{opacity:1}}
+@keyframes trace{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+@keyframes eq{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bloom" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6fe3ff" stroke-opacity=".05"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".35"/></pattern>
+<linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#6fe3ff" stop-opacity=".7"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeX" x1="0" x2="1"><stop offset="0" stop-color="#d8b46a" stop-opacity="0"/><stop offset=".5" stop-color="#d8b46a" stop-opacity=".8"/><stop offset="1" stop-color="#d8b46a" stop-opacity="0"/></linearGradient>
+
+</defs>
+
+<path d="M13 1H367L379 13V47L367 59H13L1 47V13Z" fill="#070c12"/>
+<path d="M13 1H367L379 13V47L367 59H13L1 47V13Z" fill="#6fe3ff" fill-opacity=".06"/>
+<path d="M13 1H367L379 13V47L367 59H13L1 47V13Z" fill="none" stroke="#6fe3ff" stroke-opacity=".7"/>
+<path class="trace" style="animation-duration:5s" d="M13 1H367L379 13V47L367 59H13L1 47V13Z" pathLength="1000" fill="none" stroke="#6fe3ff" stroke-width="2" stroke-dasharray="80 920" filter="url(#glow)"/>
+<text class="s" x="190.0" y="36" font-size="15" font-weight="400" letter-spacing="5" fill="#6fe3ff" text-anchor="middle" filter="url(#glow)">ALL REPOSITORIES ↗</text>
+
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 250" width="590" height="250" role="img" aria-labelledby="t d">
+<title id="t">HelpLoop — project file 04</title>
+<desc id="d">HelpLoop: A study-help exchange concept for KAIST students.</desc>
+<style>
+.m{font-family:'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.s{font-family:'Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.blink{animation:blink 1.1s steps(1) infinite}
+.flick{animation:flick 8s linear infinite}
+.trace{animation:trace 7s linear infinite}
+.eq{transform-box:fill-box;transform-origin:center;animation:eq 1.6s ease-in-out infinite alternate}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes flick{0%,90%,100%{opacity:1}91%{opacity:.55}92%{opacity:1}95%{opacity:.7}96%{opacity:1}}
+@keyframes trace{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+@keyframes eq{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bloom" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6fe3ff" stroke-opacity=".05"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".35"/></pattern>
+<linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#6fe3ff" stop-opacity=".7"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeX" x1="0" x2="1"><stop offset="0" stop-color="#d8b46a" stop-opacity="0"/><stop offset=".5" stop-color="#d8b46a" stop-opacity=".8"/><stop offset="1" stop-color="#d8b46a" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeG2" x1="0" x2="1"><stop offset="0" stop-color="#d8b46a"/><stop offset="1" stop-color="#d8b46a" stop-opacity="0"/></linearGradient>
+</defs>
+
+<path d="M17 1H573L589 17V233L573 249H17L1 233V17Z" fill="#060b12"/>
+<path d="M17 1H573L589 17V233L573 249H17L1 233V17Z" fill="url(#grid)"/>
+<path d="M17 1H573L589 17V233L573 249H17L1 233V17Z" fill="none" stroke="#6fe3ff" stroke-opacity=".28"/>
+<path class="trace" style="animation-duration:7.5s" d="M17 1H573L589 17V233L573 249H17L1 233V17Z" pathLength="1000" fill="none" stroke="#6fe3ff" stroke-width="2" stroke-dasharray="50 950" filter="url(#glow)"/>
+<text class="s" x="564" y="120" font-size="118" font-weight="100" fill="#6fe3ff" fill-opacity=".07" text-anchor="end">04</text>
+<text class="m" x="30" y="40" font-size="13" letter-spacing="3" fill="#d8b46a">FILE 04  ·  HELPLOOP</text>
+<circle class="pulse" cx="556" cy="36" r="3.5" fill="#5dffa8"/>
+<text class="m" x="544" y="40" font-size="13" letter-spacing="3" fill="#6fe3ff" fill-opacity=".6" text-anchor="end">ONLINE</text>
+<text class="s" x="30" y="94" font-size="32" font-weight="300" letter-spacing="1" fill="#eaf7ff">HelpLoop</text>
+<path d="M30 114H140" stroke="url(#fadeG2)"/>
+<text class="s" x="30" y="150" font-size="17" font-weight="300" fill="#a9c6d4">A study-help exchange concept</text><text class="s" x="30" y="174" font-size="17" font-weight="300" fill="#a9c6d4">for KAIST students.</text>
+<path d="M30 200H560" stroke="#6fe3ff" stroke-opacity=".12"/>
+<text class="m" x="30" y="226" font-size="13" letter-spacing="2" fill="#6fe3ff" fill-opacity=".85">COMMUNITY · EDTECH</text>
+<text class="m" x="560" y="226" font-size="13" letter-spacing="3" fill="#d8b46a" text-anchor="end">ACCESS ▸</text>
+
+</svg>

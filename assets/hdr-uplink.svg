@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-labelledby="t d">
+<title id="t">04 UPLINK</title>
+<desc id="d">Section header: Uplink</desc>
+<style>
+.m{font-family:'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.s{font-family:'Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.blink{animation:blink 1.1s steps(1) infinite}
+.flick{animation:flick 8s linear infinite}
+.trace{animation:trace 7s linear infinite}
+.eq{transform-box:fill-box;transform-origin:center;animation:eq 1.6s ease-in-out infinite alternate}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes flick{0%,90%,100%{opacity:1}91%{opacity:.55}92%{opacity:1}95%{opacity:.7}96%{opacity:1}}
+@keyframes trace{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+@keyframes eq{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bloom" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6fe3ff" stroke-opacity=".05"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".35"/></pattern>
+<linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#6fe3ff" stop-opacity=".7"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeX" x1="0" x2="1"><stop offset="0" stop-color="#d8b46a" stop-opacity="0"/><stop offset=".5" stop-color="#d8b46a" stop-opacity=".8"/><stop offset="1" stop-color="#d8b46a" stop-opacity="0"/></linearGradient>
+
+</defs>
+
+<path d="M15 1H1185L1199 15V61L1185 75H15L1 61V15Z" fill="#060b12"/>
+<path d="M15 1H1185L1199 15V61L1185 75H15L1 61V15Z" fill="url(#grid)"/>
+<path d="M15 1H1185L1199 15V61L1185 75H15L1 61V15Z" fill="none" stroke="#6fe3ff" stroke-opacity=".22"/>
+<path d="M32 22l7 7-7 7-7-7z" fill="none" stroke="#d8b46a" stroke-width="1.5"/>
+<text class="m" x="52" y="35" font-size="14" letter-spacing="3" fill="#d8b46a">04</text>
+<text class="s" x="92" y="37" font-size="23" font-weight="300" letter-spacing="7" fill="#e3f3fa">UPLINK</text>
+<text class="m" x="1172" y="35" font-size="14" letter-spacing="2" fill="#6fe3ff" fill-opacity=".6" text-anchor="end">// open --guptios</text>
+<path d="M24 54H1176" stroke="url(#fadeR)" stroke-opacity=".7"/>
+<path d="M24 58V61 M40 58V61 M56 58V61 M72 58V61 M88 58V61 M104 58V61 M120 58V61 M136 58V61 M152 58V61 M168 58V61 M184 58V61 M200 58V64 M216 58V61 M232 58V61 M248 58V61 M264 58V61 M280 58V61 M296 58V61 M312 58V61 M328 58V61 M344 58V61 M360 58V61 M376 58V61 M392 58V61 M408 58V61 M424 58V61 M440 58V61 M456 58V61 M472 58V61 M488 58V61 M504 58V61 M520 58V61 M536 58V61 M552 58V61 M568 58V61 M584 58V61 M600 58V64 M616 58V61 M632 58V61 M648 58V61 M664 58V61 M680 58V61 M696 58V61 M712 58V61 M728 58V61 M744 58V61 M760 58V61 M776 58V61 M792 58V61 M808 58V61 M824 58V61 M840 58V61 M856 58V61 M872 58V61 M888 58V61 M904 58V61 M920 58V61 M936 58V61 M952 58V61 M968 58V61 M984 58V61 M1000 58V64 M1016 58V61 M1032 58V61 M1048 58V61 M1064 58V61 M1080 58V61 M1096 58V61 M1112 58V61 M1128 58V61 M1144 58V61 M1160 58V61 M1176 58V61" stroke="#6fe3ff" stroke-opacity=".22"/>
+<path class="trace" d="M24 54H1176" pathLength="1000" stroke="#6fe3ff" stroke-width="2" stroke-dasharray="60 940" filter="url(#glow)"/>
+
+</svg>

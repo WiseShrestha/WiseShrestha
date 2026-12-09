@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="t d">
+<title id="t">GuptiOS — featured build</title>
+<desc id="d">GuptiOS: my personal portfolio, inspired by a retro desktop.</desc>
+<style>
+.m{font-family:'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.s{font-family:'Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.blink{animation:blink 1.1s steps(1) infinite}
+.flick{animation:flick 8s linear infinite}
+.trace{animation:trace 7s linear infinite}
+.eq{transform-box:fill-box;transform-origin:center;animation:eq 1.6s ease-in-out infinite alternate}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes flick{0%,90%,100%{opacity:1}91%{opacity:.55}92%{opacity:1}95%{opacity:.7}96%{opacity:1}}
+@keyframes trace{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+@keyframes eq{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bloom" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6fe3ff" stroke-opacity=".05"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".35"/></pattern>
+<linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#6fe3ff" stop-opacity=".7"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeX" x1="0" x2="1"><stop offset="0" stop-color="#d8b46a" stop-opacity="0"/><stop offset=".5" stop-color="#d8b46a" stop-opacity=".8"/><stop offset="1" stop-color="#d8b46a" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeG2" x1="0" x2="1"><stop offset="0" stop-color="#d8b46a"/><stop offset="1" stop-color="#d8b46a" stop-opacity="0"/></linearGradient>
+<linearGradient id="beamUp" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6fe3ff" stop-opacity=".35"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="fglow" cx=".81" cy=".55" r=".4"><stop offset="0" stop-color="#6fe3ff" stop-opacity=".10"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></radialGradient>
+</defs>
+
+<path d="M21 1H1179L1199 21V219L1179 239H21L1 219V21Z" fill="#060b12"/>
+<path d="M21 1H1179L1199 21V219L1179 239H21L1 219V21Z" fill="url(#grid)"/>
+<rect width="1200" height="240" fill="url(#fglow)"/>
+<path d="M21 1H1179L1199 21V219L1179 239H21L1 219V21Z" fill="none" stroke="#d8b46a" stroke-opacity=".45"/>
+<path class="trace" style="animation-duration:10s" d="M21 1H1179L1199 21V219L1179 239H21L1 219V21Z" pathLength="1000" fill="none" stroke="#d8b46a" stroke-width="2" stroke-dasharray="40 960" filter="url(#glow)"/>
+<text class="m" x="36" y="46" font-size="13" letter-spacing="3" fill="#d8b46a">FEATURED BUILD  ·  GUPTIOS</text>
+<text class="s" x="36" y="108" font-size="44" font-weight="200" letter-spacing="3" fill="#eaf7ff" filter="url(#glow)">GuptiOS</text>
+<path d="M36 130H200" stroke="url(#fadeG2)"/>
+<text class="s" x="36" y="164" font-size="17" font-weight="300" fill="#a9c6d4">My personal portfolio, inspired by a retro desktop.</text>
+<text class="s" x="36" y="190" font-size="17" font-weight="300" fill="#a9c6d4">Pull up a chair and click around.</text>
+<text class="m" x="36" y="216" font-size="13" letter-spacing="2" fill="#6fe3ff" fill-opacity=".85">PORTFOLIO · RETRO UI · WEB</text>
+<!-- projector beam -->
+<path d="M970 222L810 190H1130Z" fill="url(#beamUp)"/>
+<ellipse cx="970" cy="222" rx="46" ry="6" fill="none" stroke="#6fe3ff" stroke-opacity=".7"/>
+<ellipse class="pulse" cx="970" cy="222" rx="24" ry="3" fill="#6fe3ff" filter="url(#glow)"/>
+<!-- holo window -->
+<g class="flick" transform="translate(820 40) skewX(-8)" fill="none" stroke="#6fe3ff">
+  <rect width="300" height="150" fill="#6fe3ff" fill-opacity=".05" stroke-opacity=".8"/>
+  <path d="M0 22H300" stroke-opacity=".6"/>
+  <path d="M260 8h8v8h-8z M274 8h8v8h-8z M288 8h8v8h-8z" stroke-opacity=".6"/>
+  <text class="m" x="10" y="15" font-size="9" letter-spacing="2" fill="#6fe3ff" stroke="none">WELCOME TO GUPTIOS</text>
+  <path d="M18 40h22v16H18z M25 56v5 M21 61h14" stroke-opacity=".7"/>
+  <path d="M18 80h9l3 3h11v14H18z" stroke-opacity=".7"/>
+  <path d="M20 110h16v20H20z M23 116h10 M23 120h10 M23 124h7" stroke-opacity=".7"/>
+  <rect x="70" y="36" width="210" height="96" stroke-opacity=".35" fill="#6fe3ff" fill-opacity=".04"/>
+  <path d="M84 56H220 M84 70H260 M84 84H200 M84 98H244" stroke-opacity=".3" stroke-width="3"/>
+  <path d="M0 138H300" stroke-opacity=".5"/>
+  <path d="M6 141h28v6H6z" fill="#6fe3ff" fill-opacity=".25" stroke="none"/>
+</g>
+<text class="m" x="1164" y="216" font-size="13" letter-spacing="3" fill="#d8b46a" text-anchor="end">OPEN ▸</text>
+
+</svg>

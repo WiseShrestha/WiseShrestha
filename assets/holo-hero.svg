@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-labelledby="t d">
+<title id="t">Shresth Gupta — GuptiOS Holo Edition</title>
+<desc id="d">A dark holographic interface with a glowing arc-reactor core, introducing Shresth Gupta, Computer Science and Business at KAIST.</desc>
+<style>
+.m{font-family:'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.s{font-family:'Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.blink{animation:blink 1.1s steps(1) infinite}
+.flick{animation:flick 8s linear infinite}
+.trace{animation:trace 7s linear infinite}
+.eq{transform-box:fill-box;transform-origin:center;animation:eq 1.6s ease-in-out infinite alternate}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes flick{0%,90%,100%{opacity:1}91%{opacity:.55}92%{opacity:1}95%{opacity:.7}96%{opacity:1}}
+@keyframes trace{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+@keyframes eq{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bloom" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6fe3ff" stroke-opacity=".05"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".35"/></pattern>
+<linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#6fe3ff" stop-opacity=".7"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeX" x1="0" x2="1"><stop offset="0" stop-color="#d8b46a" stop-opacity="0"/><stop offset=".5" stop-color="#d8b46a" stop-opacity=".8"/><stop offset="1" stop-color="#d8b46a" stop-opacity="0"/></linearGradient>
+<radialGradient id="core"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#6fe3ff" stop-opacity=".9"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx="0.25" cy=".5" r=".75"><stop offset="0" stop-color="#0d2633"/><stop offset=".55" stop-color="#060c14"/><stop offset="1" stop-color="#020306"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fe3ff" stop-opacity="0"/><stop offset=".9" stop-color="#6fe3ff" stop-opacity=".07"/><stop offset="1" stop-color="#6fe3ff" stop-opacity=".18"/></linearGradient>
+<linearGradient id="fadeG" x1="0" x2="1"><stop offset="0" stop-color="#d8b46a"/><stop offset="1" stop-color="#d8b46a" stop-opacity="0"/></linearGradient>
+</defs>
+
+<rect width="1200" height="440" fill="#04070c"/>
+<rect width="1200" height="440" fill="url(#vig)"/>
+<rect width="1200" height="440" fill="url(#grid)"/>
+<rect x="12" y="12" width="1176" height="416" fill="none" stroke="#6fe3ff" stroke-opacity=".18"/>
+<path d="M12 38V12H38 M1162 12H1188V38 M1188 402V428H1162 M38 428H12V402" fill="none" stroke="#d8b46a" stroke-opacity="0.9" stroke-width="1.5"/>
+<text class="m" x="36" y="40" font-size="13" letter-spacing="3" fill="#6fe3ff" fill-opacity=".5">HOLOGRAPHIC PROFILE INTERFACE</text>
+<text class="m" x="1164" y="40" font-size="13" letter-spacing="3" fill="#d8b46a" fill-opacity=".75" text-anchor="end">GUEST ACCESS · GRANTED</text>
+
+<g>
+  <circle cx="300" cy="222" r="120" fill="#6fe3ff" opacity=".10" filter="url(#bloom)"/>
+  <path d="M100 222H240 M360 222H500 M300 22V162 M300 282V422" stroke="#6fe3ff" stroke-opacity=".14"/>
+  <circle cx="300" cy="222" r="188" fill="none" stroke="#6fe3ff" stroke-opacity=".12"/>
+  <g><path d="M263.4 49.8A176 176 0 0 1 336.6 49.8 M336.6 394.2A176 176 0 0 1 263.4 394.2" fill="none" stroke="#d8b46a" stroke-width="2" stroke-opacity=".85"/><animateTransform attributeName="transform" type="rotate" from="360 300 222" to="0 300 222" dur="40s" repeatCount="indefinite"/></g>
+  <g><path d="M446.0 222.0L460.0 222.0 M449.8 229.9L455.8 230.2 M449.2 237.7L455.1 238.3 M448.2 245.5L454.1 246.4 M446.7 253.2L452.6 254.4 M444.9 260.8L450.7 262.4 M442.7 268.4L448.4 270.2 M440.0 275.8L445.6 277.9 M437.0 283.0L442.5 285.5 M433.7 290.1L439.0 292.8 M426.4 295.0L438.6 302.0 M425.8 303.7L430.8 307.0 M421.4 310.2L426.2 313.7 M416.6 316.4L421.2 320.2 M411.5 322.4L415.9 326.4 M406.1 328.1L410.3 332.3 M400.4 333.5L404.4 337.9 M394.4 338.6L398.2 343.2 M388.2 343.4L391.7 348.2 M381.7 347.8L385.0 352.8 M373.0 348.4L380.0 360.6 M368.1 355.7L370.8 361.0 M361.0 359.0L363.5 364.5 M353.8 362.0L355.9 367.6 M346.4 364.7L348.2 370.4 M338.8 366.9L340.4 372.7 M331.2 368.7L332.4 374.6 M323.5 370.2L324.4 376.1 M315.7 371.2L316.3 377.1 M307.9 371.8L308.2 377.8 M300.0 368.0L300.0 382.0 M292.1 371.8L291.8 377.8 M284.3 371.2L283.7 377.1 M276.5 370.2L275.6 376.1 M268.8 368.7L267.6 374.6 M261.2 366.9L259.6 372.7 M253.6 364.7L251.8 370.4 M246.2 362.0L244.1 367.6 M239.0 359.0L236.5 364.5 M231.9 355.7L229.2 361.0 M227.0 348.4L220.0 360.6 M218.3 347.8L215.0 352.8 M211.8 343.4L208.3 348.2 M205.6 338.6L201.8 343.2 M199.6 333.5L195.6 337.9 M193.9 328.1L189.7 332.3 M188.5 322.4L184.1 326.4 M183.4 316.4L178.8 320.2 M178.6 310.2L173.8 313.7 M174.2 303.7L169.2 307.0 M173.6 295.0L161.4 302.0 M166.3 290.1L161.0 292.8 M163.0 283.0L157.5 285.5 M160.0 275.8L154.4 277.9 M157.3 268.4L151.6 270.2 M155.1 260.8L149.3 262.4 M153.3 253.2L147.4 254.4 M151.8 245.5L145.9 246.4 M150.8 237.7L144.9 238.3 M150.2 229.9L144.2 230.2 M154.0 222.0L140.0 222.0 M150.2 214.1L144.2 213.8 M150.8 206.3L144.9 205.7 M151.8 198.5L145.9 197.6 M153.3 190.8L147.4 189.6 M155.1 183.2L149.3 181.6 M157.3 175.6L151.6 173.8 M160.0 168.2L154.4 166.1 M163.0 161.0L157.5 158.5 M166.3 153.9L161.0 151.2 M173.6 149.0L161.4 142.0 M174.2 140.3L169.2 137.0 M178.6 133.8L173.8 130.3 M183.4 127.6L178.8 123.8 M188.5 121.6L184.1 117.6 M193.9 115.9L189.7 111.7 M199.6 110.5L195.6 106.1 M205.6 105.4L201.8 100.8 M211.8 100.6L208.3 95.8 M218.3 96.2L215.0 91.2 M227.0 95.6L220.0 83.4 M231.9 88.3L229.2 83.0 M239.0 85.0L236.5 79.5 M246.2 82.0L244.1 76.4 M253.6 79.3L251.8 73.6 M261.2 77.1L259.6 71.3 M268.8 75.3L267.6 69.4 M276.5 73.8L275.6 67.9 M284.3 72.8L283.7 66.9 M292.1 72.2L291.8 66.2 M300.0 76.0L300.0 62.0 M307.9 72.2L308.2 66.2 M315.7 72.8L316.3 66.9 M323.5 73.8L324.4 67.9 M331.2 75.3L332.4 69.4 M338.8 77.1L340.4 71.3 M346.4 79.3L348.2 73.6 M353.8 82.0L355.9 76.4 M361.0 85.0L363.5 79.5 M368.1 88.3L370.8 83.0 M373.0 95.6L380.0 83.4 M381.7 96.2L385.0 91.2 M388.2 100.6L391.7 95.8 M394.4 105.4L398.2 100.8 M400.4 110.5L404.4 106.1 M406.1 115.9L410.3 111.7 M411.5 121.6L415.9 117.6 M416.6 127.6L421.2 123.8 M421.4 133.8L426.2 130.3 M425.8 140.3L430.8 137.0 M426.4 149.0L438.6 142.0 M433.7 153.9L439.0 151.2 M437.0 161.0L442.5 158.5 M440.0 168.2L445.6 166.1 M442.7 175.6L448.4 173.8 M444.9 183.2L450.7 181.6 M446.7 190.8L452.6 189.6 M448.2 198.5L454.1 197.6 M449.2 206.3L455.1 205.7 M449.8 214.1L455.8 213.8" stroke="#6fe3ff" stroke-opacity=".55" stroke-width="1.2"/><animateTransform attributeName="transform" type="rotate" from="360 300 222" to="0 300 222" dur="60s" repeatCount="indefinite"/></g>
+  <g><circle cx="300" cy="222" r="134" fill="none" stroke="#6fe3ff" stroke-opacity=".5" stroke-dasharray="2 7"/><animateTransform attributeName="transform" type="rotate" from="0 300 222" to="360 300 222" dur="30s" repeatCount="indefinite"/></g>
+  <g><path d="M412.3 241.8A114 114 0 0 1 304.0 335.9 M226.7 309.3A114 114 0 0 1 199.3 168.5 M261.0 114.9A114 114 0 0 1 396.7 161.6" fill="none" stroke="#6fe3ff" stroke-width="5" stroke-opacity=".75" filter="url(#glow)"/><animateTransform attributeName="transform" type="rotate" from="0 300 222" to="360 300 222" dur="16s" repeatCount="indefinite"/></g>
+  <circle cx="300" cy="222" r="94" fill="none" stroke="#d8b46a" stroke-opacity=".6"/>
+  <g><circle cx="300" cy="222" r="70" fill="none" stroke="#6fe3ff" stroke-opacity=".35" stroke-width="16" stroke-dasharray="30.65 6"/><animateTransform attributeName="transform" type="rotate" from="360 300 222" to="0 300 222" dur="90s" repeatCount="indefinite"/></g>
+  <circle cx="300" cy="222" r="52" fill="none" stroke="#6fe3ff" stroke-opacity=".8"/>
+  <circle class="pulse" cx="300" cy="222" r="46" fill="url(#core)"/>
+  <circle cx="300" cy="222" r="16" fill="#f4fdff" filter="url(#glow)"/>
+  <g><circle cx="460" cy="222" r="3.5" fill="#d8b46a" filter="url(#glow)"/><animateTransform attributeName="transform" type="rotate" from="0 300 222" to="360 300 222" dur="12s" repeatCount="indefinite"/></g>
+  <text class="m" x="428" y="66" font-size="12" letter-spacing="2" fill="#6fe3ff" fill-opacity=".6">ARC-CORE</text>
+  <text class="m" x="428" y="86" font-size="12" letter-spacing="2" fill="#d8b46a" fill-opacity=".8">STABLE</text>
+  <path d="M392 130L418 82H496" fill="none" stroke="#6fe3ff" stroke-opacity=".35"/>
+  <text class="m" x="104" y="390" font-size="12" letter-spacing="2" fill="#6fe3ff" fill-opacity=".5">SYNC 0.998</text>
+  <path d="M196 326L180 376H104" fill="none" stroke="#6fe3ff" stroke-opacity=".3"/>
+</g>
+<g class="flick">
+  <text class="m" x="572" y="114" font-size="14" letter-spacing="5" fill="#6fe3ff" fill-opacity=".75">GUPTIOS  //  HOLO EDITION</text>
+  <text class="m" x="572" y="146" font-size="14" letter-spacing="1" fill="#8fb0c0" fill-opacity=".85">&gt; loading profile .......... <tspan fill="#6fe3ff">OK</tspan><tspan class="blink" fill="#6fe3ff"> ▌</tspan></text>
+  <text class="s" x="572" y="218" font-size="58" font-weight="200" fill="#eaf7ff" textLength="560" lengthAdjust="spacing" filter="url(#glow)">SHRESTH GUPTA</text>
+  <path d="M572 244H1132" stroke="url(#fadeG)" stroke-width="1"/>
+  <path d="M572 240l4 4-4 4-4-4z" fill="#d8b46a"/>
+  <text class="s" x="572" y="282" font-size="20" font-weight="300" letter-spacing="1.5" fill="#d6ecf6">Computer Science + Business  ·  KAIST</text>
+  <text class="s" x="572" y="312" font-size="17" font-weight="300" letter-spacing=".3" fill="#8fb0c0">Curious about the places where code, numbers and business meet.</text>
+  <g class="m" font-size="13" letter-spacing="3">
+    <text x="572" y="358" fill="#d8b46a">FOCUS</text>
+    <text x="572" y="380" font-size="14" letter-spacing="1.5" fill="#6fe3ff">QUANT · ML · VENTURES</text>
+    <text x="802" y="358" fill="#d8b46a">BASE</text>
+    <text x="802" y="380" font-size="14" letter-spacing="1.5" fill="#6fe3ff">KAIST · KOREA</text>
+    <text x="982" y="358" fill="#d8b46a">STATUS</text>
+    <circle class="pulse" cx="987" cy="375" r="4" fill="#5dffa8"/>
+    <text x="1000" y="380" font-size="14" letter-spacing="1.5" fill="#6fe3ff">BUILDING</text>
+  </g>
+</g>
+<text class="m" x="36" y="412" font-size="13" letter-spacing="3" fill="#6fe3ff" fill-opacity=".4">◆ ALL SYSTEMS NOMINAL</text>
+<text class="m" x="1164" y="412" font-size="13" letter-spacing="3" fill="#6fe3ff" fill-opacity=".4" text-anchor="end">SCROLL TO EXPLORE ▾</text>
+<rect width="1200" height="70" fill="url(#beam)" opacity=".55"><animateTransform attributeName="transform" type="translate" from="0 -80" to="0 440" dur="6s" repeatCount="indefinite"/></rect>
+<rect width="1200" height="440" fill="url(#scan)"/>
+
+</svg>
