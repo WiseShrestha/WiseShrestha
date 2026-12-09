@@ -50,7 +50,13 @@ I like getting into the details: understanding a dataset, an algorithm, or the t
 
 <br><br>
 
-<img src="assets/hdr-uplink.svg" width="100%" alt="04 — Uplink" />
+<img src="assets/hdr-skyline.svg" width="100%" alt="04 — Activity Skyline" />
+
+<img src="assets/skyline.svg" width="100%" alt="Contribution skyline: a 3D city of my GitHub contributions over the last 12 months, refreshed daily." />
+
+<br><br>
+
+<img src="assets/hdr-uplink.svg" width="100%" alt="05 — Uplink" />
 
 <div align="center">
 
